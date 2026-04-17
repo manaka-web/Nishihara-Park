@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>西原第五公園バーチャルツアー</title>
+<meta charset="utf-8">
+<meta name="viewport" content="target-densitydpi=device-dpi, width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no, minimal-ui" />
+<style> @-ms-viewport { width: device-width; } </style>
+<link rel="stylesheet" href="vendor/reset.min.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="custom.css">
+<!-- custom.CSSは一番下に入れる👆 -->
+</head>
+<body class="multiple-scenes ">
+
+<div id="pano"></div>
+
+<div id="sceneList">
+  <ul class="scenes">
+    
+<li>
+      <a href="javascript:void(0)" class="scene" data-id="0-">
+        <div class="sceneCard">
+          <img class="sceneThumb" src="thumbs/0-.jpg" alt="掲示板前">
+          <div class="sceneMeta">
+            <div class="sceneTitle">掲示板前</div>
+            <div class="sceneSub">タップで移動</div>
+          </div>
+        </div>
+      </a>
+    </li>
+
+    <li>
+      <a href="javascript:void(0)" class="scene" data-id="1-">
+        <div class="sceneCard">
+          <img class="sceneThumb" src="thumbs/1-.jpg" alt="正面入口">
+          <div class="sceneMeta">
+            <div class="sceneTitle">正面入口</div>
+            <div class="sceneSub">タップで移動</div>
+          </div>
+        </div>
+      </a>
+    </li>
+
+    <li>
+      <a href="javascript:void(0)" class="scene" data-id="2-">
+        <div class="sceneCard">
+          <img class="sceneThumb" src="thumbs/2-.jpg" alt="滑り台前">
+          <div class="sceneMeta">
+            <div class="sceneTitle">滑り台前</div>
+            <div class="sceneSub">タップで移動</div>
+          </div>
+        </div>
+      </a>
+    </li>
+    <li>
+      <a href="javascript:void(0)" class="scene" data-id="3-">
+        <div class="sceneCard">
+          <img class="sceneThumb" src="thumbs/3-.jpg" alt="ベンチ前">
+          <div class="sceneMeta">
+            <div class="sceneTitle">ベンチ前</div>
+            <div class="sceneSub">タップで移動</div>
+          </div>
+        </div>
+      </a>
+    </li>
+
+    <li>
+      <a href="javascript:void(0)" class="scene" data-id="4-">
+        <div class="sceneCard">
+          <img class="sceneThumb" src="thumbs/4-.jpg" alt="裏口">
+          <div class="sceneMeta">
+            <div class="sceneTitle">裏口</div>
+            <div class="sceneSub">タップで移動</div>
+          </div>
+        </div>
+      </a>
+    </li>
+   
+  </ul>
+</div>
+
+<div id="titleBar">
+  <h1 class="sceneName"></h1>
+</div>
+
+<a href="javascript:void(0)" id="autorotateToggle">
+  <img class="icon off" src="img/play.png">
+  <img class="icon on" src="img/pause.png">
+</a>
+
+<a href="javascript:void(0)" id="fullscreenToggle">
+  <img class="icon off" src="img/fullscreen.png">
+  <img class="icon on" src="img/windowed.png">
+</a>
+
+<a href="javascript:void(0)" id="sceneListToggle">
+  <img class="icon off" src="img/expand.png">
+  <img class="icon on" src="img/collapse.png">
+</a>
+
+<a href="javascript:void(0)" id="viewUp" class="viewControlButton viewControlButton-1">
+  <img class="icon" src="img/up.png">
+</a>
+<a href="javascript:void(0)" id="viewDown" class="viewControlButton viewControlButton-2">
+  <img class="icon" src="img/down.png">
+</a>
+<a href="javascript:void(0)" id="viewLeft" class="viewControlButton viewControlButton-3">
+  <img class="icon" src="img/left.png">
+</a>
+<a href="javascript:void(0)" id="viewRight" class="viewControlButton viewControlButton-4">
+  <img class="icon" src="img/right.png">
+</a>
+<a href="javascript:void(0)" id="viewIn" class="viewControlButton viewControlButton-5">
+  <img class="icon" src="img/plus.png">
+</a>
+<a href="javascript:void(0)" id="viewOut" class="viewControlButton viewControlButton-6">
+  <img class="icon" src="img/minus.png">
+</a>
+
+<script src="vendor/screenfull.min.js" ></script>
+<script src="vendor/bowser.min.js" ></script>
+<script src="vendor/marzipano.js" ></script>
+
+<script src="data.js"></script>
+<script src="index.js"></script>
+<script src="custom.js"></script>
+<!-- custom.jsは一番下に入れる👆 -->
+
+</body>
+</html>
